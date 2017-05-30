@@ -1,42 +1,56 @@
-# Welcome
+# Installatiehandleiding LaTeX voor docenten opleiding Elektrotechniek Hogeschool Rotterdam
 
-Welcome to your wiki! This is the default page we've installed for your convenience. Go ahead and edit it.
+Op deze Wiki wordt beschreven hoe je LaTeX kunt installeren en hoe je aan documenten die m.b.v. de LaTeX-stijl van de opleiding Elektrotechniek zijn opgemaakt kunt bewerken. 
 
-## Wiki features
+## Installatie
+Download en installeer de volgende programma's:
 
-This wiki uses the [Markdown](http://daringfireball.net/projects/markdown/) syntax. The [MarkDownDemo tutorial](https://bitbucket.org/tutorials/markdowndemo) shows how various elements are rendered. [Bitbucket documentation](https://confluence.atlassian.com/display/BITBUCKET/Use+a+wiki) has more information about how using a wiki.
+- [http://mirror.ctan.org/systems/texlive/tlnet/install-tl-windows.exe]()
+- [https://downloads.atlassian.com/software/sourcetree/windows/ga/SourceTreeSetup-2.0.20.1.exe]()
+- [https://sourceforge.net/projects/texstudio/files/texstudio/TeXstudio%202.12.4/texstudio-2.12.4-win-qt5.6.2.exe/download]()
+- [http://gnuwin32.sourceforge.net/packages/coreutils.htm]()
+- [http://gnuwin32.sourceforge.net/packages/make.htm]()
 
-The wiki itself is actually a git repository, which means you can clone it, edit it locally/offline, add images or any other file type, and push it back to us. It will be live immediately.
+Installeer alle programma's in hun default directories.
 
-Go ahead and try:
+##Git
+In deze Wiki gaan we ervan uit dat je git (een versiebeheer tool) gebruikt m.b.v. het programma SourceTree.
 
-```
-$ git clone https://bitbucket.org/HR_ELEKTRO/latex-stijl.git/wiki
-```
+Als voorbeeld laten we zien hoe je een opdracht van het vak PVE12 kunt aanpassen.
 
-Wiki pages are normal files, with the .md extension. You can edit them locally, as well as creating new ones.
+Open je favoriete browser en ga naar het juiste git repository. In dit geval is dat [https://bitbucket.org/HR_ELEKTRO/pve12]().
 
-## Syntax highlighting
+Selecteer HTTPS in plaats van SSH, zie onderstaande figuur.
 
+![Selecteer HTTPS in plaats van SSH](screen1a.png)
 
-You can also highlight snippets of text (we use the excellent [Pygments][] library).
+Klik op het download knopje links van HTTPS en klik op de knop Clone in SourceTree.
 
-[Pygments]: http://pygments.org/
+![klik op de knop Clone in SourceTree](screen2a.png)
 
+Als het goed is opent nu het programma SourceTree. Kies een directory waar je het repository in wilt clonen. In mijn geval is dat `C:\BroJZ_git\HR_ELEKTRO\pve12`.
 
-Here's an example of some Python code:
+Klik vervolgens op de knop Clone in SourceTree.
 
-```
-#!python
+![klik op de knop Clone in SourceTree](screen3a.png)
 
-def wiki_rocks(text):
-    formatter = lambda t: "funky"+t
-    return formatter(text)
-```
+Klik nu op Working Copy en vervolgens op de knop Open in Explorer. Je kunt nu alle bestanden uit het repository op je eigen schijf zien.
 
+![klik op de knop Working Copy in SourceTree](screen4a.png)
 
-You can check out the source of this page to see how that's done, and make sure to bookmark [the vast library of Pygment lexers][lexers], we accept the 'short name' or the 'mimetype' of anything in there.
-[lexers]: http://pygments.org/docs/lexers/
+Dubbel klik op de `.tex` file die je wilt aanpassen. In dit voorbeeld is dit `Lab1.tex`. Als het goed is opent TeXstudio en kun je het de LaTeX code wijzigen en het document compileren.
 
+In dit geval heb ik het versienummer aangepast.
 
-Have fun!
+![Edit in TeXstudio](screen5a.png)
+
+Als je deze wijzigingen wilt committen en pushen naar bitbucket, dan ga je weer naar SourceTree klik je op Stage All.
+
+![klik op Stage All in SourceTree](screen6a.png)
+
+Vul een commit bericht in. In dit geval `Versie nummer aangepast (als demo)`. Zet een vinkje bij Push changes immediately to origin/master en klik op Commit. 
+
+![klik op Stage All in SourceTree](screen7a.png)
+
+Vergeet niet om de handleiding voor de LaTeX-stijl te lezen:
+[https://bitbucket.org/HR_ELEKTRO/latex-stijl/downloads/Handleiding_LaTeX-stijl_HR_ebook.pdf]().
