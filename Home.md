@@ -1,15 +1,15 @@
 # Installatiehandleiding LaTeX voor docenten opleiding Elektrotechniek Hogeschool Rotterdam
 
-Op deze Wiki wordt beschreven hoe je LaTeX kunt installeren en hoe je aan documenten die m.b.v. de LaTeX-stijl van de opleiding Elektrotechniek zijn opgemaakt kunt bewerken. 
+Op deze Wiki wordt beschreven hoe je LaTeX kunt installeren en hoe je documenten die m.b.v. de LaTeX-stijl van de opleiding Elektrotechniek zijn opgemaakt kunt bewerken. 
 
 ## Installatie
 Download en installeer de volgende programma's:
 
-- [http://mirror.ctan.org/systems/texlive/tlnet/install-tl-windows.exe]()
-- [https://downloads.atlassian.com/software/sourcetree/windows/ga/SourceTreeSetup-2.0.20.1.exe]()
-- [https://sourceforge.net/projects/texstudio/files/texstudio/TeXstudio%202.12.4/texstudio-2.12.4-win-qt5.6.2.exe/download]()
-- [http://gnuwin32.sourceforge.net/packages/coreutils.htm]()
-- [http://gnuwin32.sourceforge.net/packages/make.htm]()
+- [http://mirror.ctan.org/systems/texlive/tlnet/install-tl-windows.exe](http://mirror.ctan.org/systems/texlive/tlnet/install-tl-windows.exe)
+- [https://downloads.atlassian.com/software/sourcetree/windows/ga/SourceTreeSetup-2.0.20.1.exe](https://downloads.atlassian.com/software/sourcetree/windows/ga/SourceTreeSetup-2.0.20.1.exe)
+- [https://sourceforge.net/projects/texstudio/files/texstudio/TeXstudio%202.12.4/texstudio-2.12.4-win-qt5.6.2.exe/download](https://sourceforge.net/projects/texstudio/files/texstudio/TeXstudio%202.12.4/texstudio-2.12.4-win-qt5.6.2.exe/download)
+- [http://gnuwin32.sourceforge.net/downlinks/coreutils.php](http://gnuwin32.sourceforge.net/downlinks/coreutils.php)
+- [http://gnuwin32.sourceforge.net/downlinks/make.php](http://gnuwin32.sourceforge.net/downlinks/make.php)
 
 Installeer alle programma's in hun default directories.
 
@@ -18,7 +18,7 @@ In deze Wiki gaan we ervan uit dat je git (een versiebeheer tool) gebruikt m.b.v
 
 Als voorbeeld laten we zien hoe je een opdracht van het vak PVE12 kunt aanpassen.
 
-Open je favoriete browser en ga naar het juiste git repository. In dit geval is dat [https://bitbucket.org/HR_ELEKTRO/pve12]().
+Open je favoriete browser en ga naar het juiste git repository. In dit geval is dat [https://bitbucket.org/HR_ELEKTRO/pve12](https://bitbucket.org/HR_ELEKTRO/pve12).
 
 Selecteer HTTPS in plaats van SSH, zie onderstaande figuur.
 
@@ -53,4 +53,4 @@ Vul een commit bericht in. In dit geval `Versie nummer aangepast (als demo)`. Ze
 ![klik op Stage All in SourceTree](screen7a.png)
 
 Vergeet niet om de handleiding voor de LaTeX-stijl te lezen:
-[https://bitbucket.org/HR_ELEKTRO/latex-stijl/downloads/Handleiding_LaTeX-stijl_HR_ebook.pdf]().
+[https://bitbucket.org/HR_ELEKTRO/latex-stijl/downloads/Handleiding_LaTeX-stijl_HR_ebook.pdf](https://bitbucket.org/HR_ELEKTRO/latex-stijl/downloads/Handleiding_LaTeX-stijl_HR_ebook.pdf).
