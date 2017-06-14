@@ -14,9 +14,9 @@ Download en installeer de volgende programma's:
 Installeer alle programma's in hun default directories.
 
 ##Git
-In deze Wiki gaan we ervan uit dat je git (een versiebeheer tool) gebruikt m.b.v. het programma SourceTree.
+In deze Wiki gaan we ervan uit dat je [git](https://git-scm.com/) (een versiebeheer tool) gebruikt m.b.v. het programma [SourceTree](https://www.sourcetreeapp.com/).
 
-Als voorbeeld laten we zien hoe je een opdracht van het vak PVE12 kunt aanpassen.
+Als voorbeeld laten we zien hoe je een lab-opdracht van het vak PVE12 kunt aanpassen.
 
 Open je favoriete browser en ga naar het juiste git repository. In dit geval is dat [https://bitbucket.org/HR_ELEKTRO/pve12](https://bitbucket.org/HR_ELEKTRO/pve12).
 
