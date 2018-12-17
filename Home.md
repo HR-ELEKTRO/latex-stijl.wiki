@@ -6,8 +6,8 @@ Op deze Wiki wordt beschreven hoe je LaTeX kunt installeren en hoe je documenten
 Download en installeer de volgende programma's:
 
 - [http://mirror.ctan.org/systems/texlive/tlnet/install-tl-windows.exe](http://mirror.ctan.org/systems/texlive/tlnet/install-tl-windows.exe)
-- [https://downloads.atlassian.com/software/sourcetree/windows/ga/SourceTreeSetup-2.0.20.1.exe](https://downloads.atlassian.com/software/sourcetree/windows/ga/SourceTreeSetup-2.0.20.1.exe)
-- [https://sourceforge.net/projects/texstudio/files/texstudio/TeXstudio%202.12.4/texstudio-2.12.4-win-qt5.6.2.exe/download](https://sourceforge.net/projects/texstudio/files/texstudio/TeXstudio%202.12.4/texstudio-2.12.4-win-qt5.6.2.exe/download)
+- [https://www.sourcetreeapp.com/](https://www.sourcetreeapp.com/)
+- [https://texstudio.org/](https://texstudio.org/)
 - [http://gnuwin32.sourceforge.net/downlinks/coreutils.php](http://gnuwin32.sourceforge.net/downlinks/coreutils.php)
 - [http://gnuwin32.sourceforge.net/downlinks/make.php](http://gnuwin32.sourceforge.net/downlinks/make.php)
 
