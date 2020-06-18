@@ -3,6 +3,59 @@
 Op deze Wiki wordt beschreven hoe je LaTeX kunt installeren en hoe je documenten die m.b.v. de LaTeX-stijl van de opleiding Elektrotechniek zijn opgemaakt kunt bewerken. 
 
 ## Installatie
+
+Op vaste PC's kun je admin rechten aanvragen maar op laptops gaat dit niet. 
+Wat volgt is een installatie handleiding om zonder admin rechten toch alle tools te gebruiken.
+
+### installatie op een schoollaptop (zonder admin rechten)
+We gaan alle applicaties installeren onder 1 map.
+Als eerste maken we op de C:\ een map aan genaamd "Files".
+Binnen C:\Files kunnen we de overige applicaties gaan installeren.
+
+#### Texlive installeren
+Download de texlive 2018 iso [hier](https://hrnl-my.sharepoint.com/:u:/r/personal/versd_hr_nl/Documents/Documents/texlive.iso?csf=1&web=0&e=CQEG57).
+We gebruiken deze oudere iso om compatabiliteitsproblemen te voorkomen met tabellen.
+
+Mount het gedownloade 'texlive.iso' bestand door met de rechtermuisknop er op te drukken, en mount te kiezen.
+![Kies mount](texlive_mount.png)
+
+Dit opent een nieuwe DVD Drive , dubbelklik nu op 'install-tl-windows.bat' en volg de installatie.
+Je kunt C:\Files\texlive\2018 kiezen als installatiemap.
+
+Na deze (lange) installatie moeten we het windows PATH aanpassen voor onze gebruiker zodat andere applicatie LaTeX kunnen vinden.
+
+Zoek op 'environment' via het startmenu en klik op 'Edit environment variables for your account.'
+![Klik op edit environment variables for your account](edit_environment.png)
+
+Dubbelklik nu op Path in het bovenste venster.
+Voeg het latex installatiepad toe aan de lijst Dus in ons geval 'C:\Files\TexLive\2018\bin\win32'
+![Voorbeeld paden](paths.png)
+
+Nu is de installatie klaar.
+
+#### Texstudio installeren
+Download de portable versie van [deze link](https://texstudio.org/#download).
+Pak dit zip bestand uit onder de C:\Files map.
+
+Dubbelklik op texstudio.exe binnen de nieuwe map om te kijken of het werkt.
+
+Als er later wordt gevraagd met welk programma je een .tex bestand wilt openen, dan kun je hierbij jouw texstudio kiezen.
+
+N.B. Met de portable versie krijg je niet een 'open with texstudio' zoals in de plaatjes hieronder. 
+Je zult zelf eenmalig de koppeling moeten maken tussen tex files en texstudio.
+
+#### GIT installeren
+
+Download de portable versie van gitscm [hier](https://git-scm.com/download/win)
+Pak deze uit binnen C:\Files
+
+Voeg nu het pad toe naar "C:\Files\PortableGit\bin" op zelfde manier als bij TexLive.
+
+Je kunt nu via Liquit ook sourcetree installeren en de rest van de handleiding volgen.
+
+
+
+### Installatie op een desktop (met admin rechten)
 Download en installeer de volgende programma's:
 
 - [http://mirror.ctan.org/systems/texlive/tlnet/install-tl-windows.exe](http://mirror.ctan.org/systems/texlive/tlnet/install-tl-windows.exe)
@@ -13,7 +66,7 @@ Download en installeer de volgende programma's:
 
 Installeer alle programma's in hun default directories.
 
-##Git
+## Git
 In deze Wiki gaan we ervan uit dat je [git](https://git-scm.com/) (een versiebeheer tool) gebruikt m.b.v. het programma [SourceTree](https://www.sourcetreeapp.com/).
 
 Als voorbeeld laten we zien hoe je een lab-opdracht van het vak PVE12 kunt aanpassen.
