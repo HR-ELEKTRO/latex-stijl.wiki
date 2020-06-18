@@ -17,6 +17,7 @@ Download de texlive 2018 iso [hier](https://hrnl-my.sharepoint.com/:u:/r/persona
 We gebruiken deze oudere iso om compatabiliteitsproblemen te voorkomen met tabellen.
 
 Mount het gedownloade 'texlive.iso' bestand door met de rechtermuisknop er op te drukken, en mount te kiezen.
+
 ![Kies mount](texlive_mount.png)
 
 Dit opent een nieuwe DVD Drive , dubbelklik nu op 'install-tl-windows.bat' en volg de installatie.
@@ -25,11 +26,13 @@ Je kunt C:\Files\texlive\2018 kiezen als installatiemap.
 Na deze (lange) installatie moeten we het windows PATH aanpassen voor onze gebruiker zodat andere applicatie LaTeX kunnen vinden.
 
 Zoek op 'environment' via het startmenu en klik op 'Edit environment variables for your account.'
-![Klik op edit environment variables for your account](edit_environment.png)
+
+![Klik op edit environment variables for your account](edit_environment.PNG)
 
 Dubbelklik nu op Path in het bovenste venster.
 Voeg het latex installatiepad toe aan de lijst Dus in ons geval 'C:\Files\TexLive\2018\bin\win32'
-![Voorbeeld paden](paths.png)
+
+![Voorbeeld paden](paths.PNG)
 
 Nu is de installatie klaar.
 
