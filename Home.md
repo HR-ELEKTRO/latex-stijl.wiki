@@ -49,13 +49,7 @@ Je zult zelf eenmalig de koppeling moeten maken tussen tex files en texstudio.
 
 #### GIT installeren
 
-Download de portable versie van gitscm [hier](https://git-scm.com/download/win)
-Pak deze uit binnen C:\Files
-
-Voeg nu het pad toe naar "C:\Files\PortableGit\bin" op zelfde manier als bij TexLive.
-
 Je kunt nu via Liquit ook sourcetree installeren en de rest van de handleiding volgen.
-
 
 
 ### Installatie op een desktop (met admin rechten)
