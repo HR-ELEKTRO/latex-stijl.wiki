@@ -4,48 +4,33 @@ Op deze Wiki wordt beschreven hoe je LaTeX kunt installeren en hoe je documenten
 
 ## Installatie
 
-Op vaste PC's kun je admin rechten aanvragen maar op laptops gaat dit niet. 
-Wat volgt is een installatie handleiding om zonder admin rechten toch alle tools te gebruiken.
+Wat volgt is een installatiehandleiding om zonder admin rechten toch alle tools te gebruiken.
 
-### installatie op een schoollaptop (zonder admin rechten)
-We gaan alle applicaties installeren onder 1 map.
-Als eerste maken we op de C:\ een map aan genaamd "Files".
-Binnen C:\Files kunnen we de overige applicaties gaan installeren.
+### Installatie op een schoollaptop (zonder admin rechten)
+We gaan alle applicaties installeren onder `C:\`.
 
 #### Texlive installeren
-Download de texlive 2018 iso [hier](https://hrnl-my.sharepoint.com/:u:/r/personal/versd_hr_nl/Documents/Documents/texlive.iso?csf=1&web=0&e=CQEG57).
-We gebruiken deze oudere iso om compatabiliteitsproblemen te voorkomen met tabellen.
+Download TeX Live [hier](https://www.tug.org/texlive/acquire-netinstall.html). In deze handleiding is gebruik gemaakt van Tex Live 2020. De installatie wijst zichzelf. Je kunt "Installeer TeXworks front-end" uitvinken.
 
-Mount het gedownloade 'texlive.iso' bestand door met de rechtermuisknop er op te drukken, en mount te kiezen.
+Na deze (lange) installatie moeten we het windows PATH aanpassen zodat andere applicaties LaTeX kunnen vinden.
 
-![Kies mount](texlive_mount.png)
+Zoek op "environment" via het startmenu en klik op "Edit environment variables for your account."
 
-Dit opent een nieuwe DVD Drive , dubbelklik nu op 'install-tl-windows.bat' en volg de installatie.
-Je kunt C:\Files\texlive\2018 kiezen als installatiemap.
-
-Na deze (lange) installatie moeten we het windows PATH aanpassen voor onze gebruiker zodat andere applicatie LaTeX kunnen vinden.
-
-Zoek op 'environment' via het startmenu en klik op 'Edit environment variables for your account.'
-
-![Klik op edit environment variables for your account](edit_environment.PNG)
-
-Dubbelklik nu op Path in het bovenste venster.
-Voeg het latex installatiepad toe aan de lijst Dus in ons geval 'C:\Files\TexLive\2018\bin\win32'
-
-![Voorbeeld paden](paths.PNG)
+Dubbelklik nu op "Path" in het bovenste venster.
+Voeg het LaTeX-installatiepad toe aan de lijst. Dus in ons geval `C:\TexLive\2020\bin\win32`.
 
 Nu is de installatie klaar.
 
-#### Texstudio installeren
+#### TeXstudio installeren
 Download de portable versie van [deze link](https://texstudio.org/#download).
-Pak dit zip bestand uit onder de C:\Files map.
+Pak dit zip bestand uit in de map `C:\texstudio`.
 
-Dubbelklik op texstudio.exe binnen de nieuwe map om te kijken of het werkt.
+Dubbelklik op "texstudio.exe" binnen de nieuwe map om te kijken of het werkt.
 
-Als er later wordt gevraagd met welk programma je een .tex bestand wilt openen, dan kun je hierbij jouw texstudio kiezen.
+Als er later wordt gevraagd met welk programma je een `.tex`-bestand wilt openen, dan kun je hierbij TeXstudio kiezen.
 
-N.B. Met de portable versie krijg je niet een 'open with texstudio' zoals in de plaatjes hieronder. 
-Je zult zelf eenmalig de koppeling moeten maken tussen tex files en texstudio.
+N.B. Met de portable versie krijg je niet een "open with texstudio" optie in Windows. 
+Je zult zelf eenmalig de koppeling moeten maken tussen `.tex`-bestanden en TeXstudio.
 
 #### GIT installeren
 
@@ -88,7 +73,7 @@ Klik nu op Working Copy en vervolgens op de knop Open in Explorer. Je kunt nu al
 
 ![klik op de knop Working Copy in SourceTree](screen4a.png)
 
-Dubbel klik op de `.tex` file die je wilt aanpassen. In dit voorbeeld is dit `Lab1.tex`. Als het goed is opent TeXstudio en kun je het de LaTeX code wijzigen en het document compileren.
+Dubbel klik op het `.tex`-bestand die je wilt aanpassen. In dit voorbeeld is dit `Lab1.tex`. Als het goed is opent TeXstudio en kun je het de LaTeX code wijzigen en het document compileren.
 
 In dit geval heb ik het versienummer aangepast.
 
