@@ -39,7 +39,7 @@ Als er later wordt gevraagd met welk programma je een `.tex`-bestand wilt openen
 N.B. Met de portable versie krijg je niet een "open with texstudio" optie in Windows. 
 Je zult zelf eenmalig de koppeling moeten maken tussen `.tex`-bestanden en TeXstudio.
 
-### GIT installeren
+### git installeren
 
 Je kunt nu via Liquit ook SourceTree installeren en de rest van de handleiding volgen.
 
@@ -103,8 +103,34 @@ Daniël zegt: ik gebruik tegenwoordig Visual Studio Code voor LaTeX documenten. 
 
 ### Installatie Microsoft Visual Studio Code met LaTeX extensies
 
-Zorg ervoor dat LaTeX commando’s en git commando’s in het windows PATH staan. Dit is uitgelegd in [TexStudio Installeren](#markdown-header-texstudio-installeren). 
+Zorg ervoor dat LaTeX commando’s en git commando’s in het windows PATH staan. Dit is uitgelegd in [TexStudio Installeren](#markdown-header-tex-live-installeren).
 
+Installeer [Visual Studio Code](https://code.visualstudio.com/). Installeer binnen Visual Studio Code, latex workshop extensie, git graph en eventueel een markdown extensie
+
+![Visual Studio Code met de benodigde extensies](vscode01.png)
+
+Open de folder waar al je git repos staan (ctrk-k en daarna ctrl-o, of via File menu)
+
+In de Explorer (bovenste icoontje) ga naar je .tex bestand en open het. Hierna verschijnt een nieuw icoontje (onderin), TeX waar je verschillende actie kunt doen, zoals bouwen, preview venster openen etc.
+
+![Links het TeX menu, rechts een live weergave. Heen en weer posities vinden werkt ook](vscode02.png)
+
+Met behulp van het derde icoontje aan de linkerkant "source control", kun je alle git repo’s bijhouden/updaten etc.
+
+![Source Control menu. Voor elke repo kun je zien of er lokale of remote veranderingen zijn](vscode03.png)
+
+![Git Graph extensie, laat alle commits handig zien](vscode04.png)
+
+Onder settings->extensions->LaTeX zijn een aantal dingen die handig zijn:
+
+- Intellisense -> Packages: Extra, meeste dingen worden al door intellisense aangevuld, maar niet extra packages. Wil je dit wel moet je het even toevoegen. Tot nu toe miste ik alleen siunitx.
+- Latex Workshop: Show Context Menu, dan kun je ook met rechtermuisknop wat commando’s vinden.
+
+Daniël zegt: Ik gebruik BitBucket met [ssh-keys](https://bitbucket.org/account/settings/ssh-keys/) wat mooi werkt. Harry merkt op: Als alternatief kun je ook een [App password](https://bitbucket.org/account/settings/app-passwords/) aanmaken.
+
+Tot slot zegt Daniël, voor de echte Nerds: Ik gebruik ook de Remote WSL extensie, zie [Developing in the Windows Subsystem for Linux with Visual Studio Code](https://code.visualstudio.com/docs/remote/wsl). Zodat ik in een Linux omgeving kan werken op een Windows machine.
+
+Erwin heeft ook nog een goede tip: In Visual Studio Code is er een extra extensie te downloaden genaamd: "ltex". Dat combineert het programma Languagetool met LaTeX. Languagetool is een spellingschecker, maar het controleert tevens op grammatica. Daarnaast kan het ook stijlvormen in de tekst verbeteren. Hier maak ik dankbaar gebruik van.
 
 # Handleidig HR-ELE LaTeX-stijl
 
