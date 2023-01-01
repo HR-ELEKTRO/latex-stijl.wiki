@@ -1,10 +1,11 @@
+<!-- LTeX: language=nl -->
 # Gebruikshandleiding LaTeX voor docenten opleiding Elektrotechniek Hogeschool Rotterdam
 
-Steeds meer docenten van de opleiding Elektrotechniek van de Hogeschool Rotterdam werken tegenwoordig met LaTeX in plaats van Word. Dit zorgt ervoor dat alle documenten er strak uitzien. Er is een speciale LaTeX hr-stijl ontwikkeld waardoor documenten er herkenbaar en allemaal hetzelfde uitzien.
+Steeds meer docenten van de opleiding Elektrotechniek van de Hogeschool Rotterdam werken tegenwoordig met LaTeX in plaats van Microsoft Word. Dit zorgt ervoor dat alle documenten er strak uitzien. Er is een speciale LaTeX hr-stijl ontwikkeld waardoor documenten er herkenbaar en allemaal hetzelfde uitzien.
 
-Een handleiding voor de LaTeX-stijl die bij de opleiding Elektrotechniek van de Hogeschool Rotterdam gebruikt wordt is hier te vinden:
+Een handleiding voor de LaTeX-stijl die bij de opleiding Elektrotechniek van de Hogeschool Rotterdam gebruikt wordt, is hier te vinden:
 
-- Om online te lezen: [https://bitbucket.org/HR_ELEKTRO/latex-stijl/downloads/Handleiding_LaTeX-stijl_HR_ebook.pdf](https://bitbucket.org/HR_ELEKTRO/latex-stijl/downloads/Handleiding_LaTeX-stijl_HR_ebook.pdf)
+- Om online te lezen: [https://bitbucket.org/HR_ELEKTRO/latex-stijl/downloads/Handleiding_LaTeX-stijl_HR_ebook.pdf](https://bitbucket.org/HR_ELEKTRO/latex-stijl/downloads/Handleiding_LaTeX-stijl_HR_ebook.pdf).
 - Om af te drukken: [https://bitbucket.org/HR_ELEKTRO/latex-stijl/downloads/Handleiding_LaTeX-stijl_HR.pdf](https://bitbucket.org/HR_ELEKTRO/latex-stijl/downloads/Handleiding_LaTeX-stijl_HR.pdf).
 
 De handleiding is uiteraard in de beschreven LaTeX-stijl geschreven. De LaTeX sources vind je in dit repository: [https://bitbucket.org/HR_ELEKTRO/latex-stijl](https://bitbucket.org/HR_ELEKTRO/latex-stijl). Er zijn meerdere documenten beschikbaar die je als voorbeeld kunt gebruiken. Deze documenten bevinden zich in diverse git-repositories waar vanuit de handleiding naar wordt verwezen.
@@ -13,18 +14,32 @@ Je kunt voordat je zelf documenten in deze stijl wilt gaan maken het beste de he
 
 Aanvullingen of verbeteringen op deze hr-stijl zijn welkom. Maak een [issue](https://bitbucket.org/HR_ELEKTRO/latex-stijl/issues) aan of neem contact op met Harry Broeders.
 
+Tabellen in LaTeX zijn vrij lastig. De hr-stijl bevat een aantal commando's om tabellen mee te maken. Een uitgebreide documentatie inclusief voorbeelden vind je hier:
+
+- Om online te lezen: [https://bitbucket.org/HR_ELEKTRO/latex-stijl/downloads/Tabel2020_ebook.pdf](https://bitbucket.org/HR_ELEKTRO/latex-stijl/downloads/Tabel2020_ebook.pdf).
+- Om af te drukken: [https://bitbucket.org/HR_ELEKTRO/latex-stijl/downloads/Tabel2020.pdf](https://bitbucket.org/HR_ELEKTRO/latex-stijl/downloads/Tabel2020.pdf).
+
+De LaTeX source vind je in het repository in het directory [Tabel2020](https://bitbucket.org/HR_ELEKTRO/latex-stijl/src/master/Tabel2020/).
+
+Een voorbeelddictaat met figuren, tabellen en listings vind je hier:
+
+- Om online te lezen: [https://bitbucket.org/HR_ELEKTRO/latex-stijl/downloads/Voorbeelddictaat_ebook.pdf](https://bitbucket.org/HR_ELEKTRO/latex-stijl/downloads/Voorbeelddictaat_ebook.pdf).
+- Om af te drukken: [https://bitbucket.org/HR_ELEKTRO/latex-stijl/downloads/Voorbeelddictaat.pdf](https://bitbucket.org/HR_ELEKTRO/latex-stijl/downloads/Voorbeelddictaat.pdf).
+
+De LaTeX source vind je in het repository in het directory [Dictaat-figuur-tabel](https://bitbucket.org/HR_ELEKTRO/latex-stijl/src/master/Dictaat-figuur-tabel/).
+
 ## Welke soort documenten zijn al ontwikkeld met LaTeX?
 
 - Cursushandleidingen, de template vind je [hier](https://bitbucket.org/HR_ELEKTRO/latex-stijl/src/master/Cursushandleiding/).
 - Tentamens, de *private* template vind je [hier](https://bitbucket.org/HR_ELEKTRO/hrtoets/src/master/).
-- Practicumopdrachten, bij diverse vakken zijn hier templates voor gemaakt. Zoek een voorbeeld wat je wilt volgen en start vandaar uit.
+- Practicumopdrachten, bij diverse vakken zijn hier templates voor gemaakt. Zoek een voorbeeld wat je wilt volgen en start van daaruit.
 - Dictaten, de template vind je [hier](https://bitbucket.org/HR_ELEKTRO/latex-stijl/src/master/Dictaat-leeg/).
 - Presentaties (met Beamer in plaats van PowerPoint), de *private* template vind je [hier](https://bitbucket.org/HR_ELEKTRO/latexbeamer/src/master/).
 
 ## Waar vind je voorbeelden?
 
 Een goed voorbeeld doet volgen. Er zijn heel veel voorbeelden te vinden op de verschillende wiki's. De meeste collega's die een wiki gebruiken om het cususmateriaal te verspreiden gebruiken LaTeX om dit materiaal te ontwikkelen.
-Als je op zoek bent naar voorbeelden, dan kun je dus het beste de wiki's afstuinen. Links naar beschikbare wiki's vind je in ons online curriculum: [https://hrelektrotechniek.bitbucket.io/](https://hrelektrotechniek.bitbucket.io/).
+Als je op zoek bent naar voorbeelden, dan kun je dus het beste de wiki's afstruinen. Links naar beschikbare wiki's vind je in ons online curriculum: [https://hrelektrotechniek.bitbucket.io/](https://hrelektrotechniek.bitbucket.io/).
 
 Enkele specifieke voorbeelden:
 
@@ -45,7 +60,7 @@ Een installatiehandleiding vind je [hier](Install.md).
 - Er zijn voor de meeste cursussen twee repositories:
      - een private repository (bijvoorbeeld: [https://bitbucket.org/HR_ELEKTRO/afs30_private_development](https://bitbucket.org/HR_ELEKTRO/afs30_private_development)), waar de studenten niet bij kunnen, om het studiemateriaal te ontwikkelen.
      - een public repository (bijvoorbeeld: [https://bitbucket.org/HR_ELEKTRO/afs30](https://bitbucket.org/HR_ELEKTRO/afs30)) met een wiki, waar de studenten wel bij kunnen, om het studiemateriaal te verspreiden.
-- De [wiki's](https://support.atlassian.com/bitbucket-cloud/docs/use-wikis-to-store-documents/) worden geschreven in [Mark Down](https://daringfireball.net/projects/markdown/syntax). Je kunt indien gewenst het programma [MarkText](https://github.com/marktext/marktext) gebruiken om wiki pagina's te editten.
+- De [wiki's](https://support.atlassian.com/bitbucket-cloud/docs/use-wikis-to-store-documents/) worden geschreven in [Mark Down](https://daringfireball.net/projects/markdown/syntax). Je kunt indien gewenst het programma [MarkText](https://github.com/marktext/marktext) gebruiken om wiki pagina's te editen.
 
 ## Collega's die kunnen helpen
 
