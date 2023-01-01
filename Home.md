@@ -48,7 +48,7 @@ Enkele specifieke voorbeelden:
 - Tentamens met uitwerkingen: [DIS10](https://bitbucket.org/HR_ELEKTRO/dis10/wiki/Toetsen/DIS10_toets_T3_2021-2022_uitwerkingen.pdf) en [TEL10](https://bitbucket.org/HR_ELEKTRO/tel10/wiki/toetsen/TEL10_2021-2022_T4_uitwerkingen.pdf).
 - Practicumopdrachten: [ELE20](https://bitbucket.org/HR_ELEKTRO/ele20/wiki/practica/Lab4_Opamp2.pdf), [EMS10](https://bitbucket.org/HR_ELEKTRO/ems10/wiki/Opdrachten/Opdrachten_Week_1_Les_2.pdf), [DIS10](https://bitbucket.org/HR_ELEKTRO/dis10/wiki/Opdrachten/Hardware_Opdrachten/DIS10_Hardware_Opdracht_2_school_ebook.pdf) en [TEL10](https://bitbucket.org/HR_ELEKTRO/tel10/wiki/practica/Lab_3_print.pdf).
 - Dictaten: [Dictaat Digitale Regelsystemen](https://bitbucket.org/HR_ELEKTRO/dis10/wiki/Dictaat/Dictaat_DIS10_ebook.pdf), [Projecthandboek Elektrotechniek](https://bitbucket.org/HR_ELEKTRO/pee50/wiki/Projecthandboek/Projecthandboek_ebook.pdf) en [Dictaat Objectgeoriënteerd Programmeren in C++](https://bitbucket.org/HR_ELEKTRO/cppprog/wiki/Home).
-- Presentaties: [DIS10](https://bitbucket.org/HR_ELEKTRO/dis10/wiki/Presentaties/DIS10_WK4_4.pdf) en [REG10](https://bitbucket.org/HR_ELEKTRO/reg10/wiki/presentaties/week%201_5_2021_2022.pdf)
+- Presentaties: [DIS10](https://bitbucket.org/HR_ELEKTRO/dis10/wiki/Presentaties/DIS10_WK4_4.pdf) en [REG10](https://bitbucket.org/HR_ELEKTRO/reg10/wiki/presentaties/week1_5.pdf)
 
 ## Installeren van de benodigde software
 
