@@ -132,6 +132,8 @@ Tot slot zegt Daniël, voor de echte Nerds: Ik gebruik ook de Remote WSL extensi
 
 Erwin heeft ook nog een goede tip: In Visual Studio Code is er een extra extensie te downloaden genaamd: "ltex". Dat combineert het programma Languagetool met LaTeX. Languagetool is een spellingschecker, maar het controleert tevens op grammatica. Daarnaast kan het ook stijlvormen in de tekst verbeteren. Hier maak ik dankbaar gebruik van.
 
+Bij het gebruik van Visual Code moet het root document aangegeven worden met het commando: `% !TEX root = filename.tex`. Dit is nodig omdat het `\documentclass`-commando in het bestand style_nl_NL.tex of style_en_US.tex staat.
+
 # Handleidig HR-ELE LaTeX-stijl
 
 **Vergeet niet om de handleiding voor de LaTeX-stijl te lezen:**
