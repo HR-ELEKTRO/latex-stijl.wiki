@@ -134,6 +134,8 @@ Erwin heeft ook nog een goede tip: In Visual Studio Code is er een extra extensi
 
 Bij het gebruik van Visual Code moet het root document aangegeven worden met het commando: `% !TEX root = filename.tex`. Dit is nodig omdat het `\documentclass`-commando in het bestand style_nl_NL.tex of style_en_US.tex staat.
 
+Een lijst met keyboard Shortcuts vind je hier: [https://github.com/James-Yu/LaTeX-Workshop/wiki/Compile](https://github.com/James-Yu/LaTeX-Workshop/wiki/Compile).
+
 # Handleidig HR-ELE LaTeX-stijl
 
 **Vergeet niet om de handleiding voor de LaTeX-stijl te lezen:**
