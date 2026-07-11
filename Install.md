@@ -1,5 +1,3 @@
-[TOC]
-
 # Installatiehandleiding LaTeX voor docenten opleiding Elektrotechniek Hogeschool Rotterdam
 
 Op deze Wiki wordt beschreven hoe je LaTeX kunt installeren en hoe je documenten die m.b.v. de LaTeX-stijl van de opleiding Elektrotechniek zijn opgemaakt kunt bewerken.
@@ -10,22 +8,23 @@ We gaan alle applicaties installeren onder `C:\`.
 
 ### TeX Live installeren
 
-Download TeX Live [hier](https://www.tug.org/texlive/acquire-netinstall.html). In deze handleiding is gebruik gemaakt van Tex Live 2022. De installatie wijst zichzelf. Je kunt "Installeer TeXworks front-end" uitvinken.
+Download TeX Live [hier](https://www.tug.org/texlive/acquire-netinstall.html). In deze handleiding is gebruik gemaakt van Tex Live 2026. De installatie wijst zichzelf. Je kunt "Installeer TeXworks front-end" uitvinken.
 
 Na deze (lange) installatie moeten we het windows PATH aanpassen zodat andere applicaties LaTeX kunnen vinden.
 
 Zoek op "environment" via het startmenu en klik op "Edit environment variables for your account."
 
 Dubbelklik nu op "Path" in het bovenste venster.
-Voeg het LaTeX-installatiepad toe aan de lijst. Dus in ons geval `C:\TexLive\2022\bin\win32`.
+Voeg het LaTeX-installatiepad toe aan de lijst. Dus in ons geval `C:\TexLive\2026\bin\win32`.
 
 Nu is de installatie klaar.
 
 Er zijn twee manieren die door verschillende collega's gebruikt worden om met LaTeX te werken:
 
-- [TeXstudio](#markdown-header-texstudio-installeren) en [SourceTree](#markdown-header-sourcetree) - aangeraden voor beginners
+- [Microsoft Visual Studio Code](#markdown-header-microsoft-visual-studio-code) - aanbevolen!
 
-- [Microsoft Visual Studio Code](#markdown-header-microsoft-visual-studio-code) - geschikt voor meer ervaren gebruikers
+- [TeXstudio](#markdown-header-texstudio-installeren) en [Github Desktop](#markdown-header-github-desktop) - misschien beter voor beginners
+
 
 ### TeXstudio installeren
 
@@ -41,12 +40,15 @@ Je zult zelf eenmalig de koppeling moeten maken tussen `.tex`-bestanden en TeXst
 
 ### git installeren
 
-Je kunt nu via Liquit ook SourceTree installeren en de rest van de handleiding volgen.
+Je kunt nu via Liquit ook GitHub Desktop installeren en de rest van de handleiding volgen.
 
-### SourceTree
+### GitHub Desktop
 
-In deze Wiki gaan we ervan uit dat je [git](https://git-scm.com/) (een versiebeheer tool) gebruikt m.b.v. het programma [SourceTree](https://www.sourcetreeapp.com/).
+In deze Wiki gaan we ervan uit dat je [git](https://git-scm.com/) (een versiebeheer tool) gebruikt m.b.v. het programma [Github Desktop](https://www.sourcetreeapp.com/).
 
+**TODO: dit deel is nog niet uitgewerkt!**
+
+<!--
 Als voorbeeld laten we zien hoe je een lab-opdracht van het vak PVE12 kunt aanpassen. Dat is lekker veilig omdat dit vak niet meer bestaat :-).
 
 Open je favoriete browser en ga naar het juiste git repository. In dit geval is dat [https://bitbucket.org/HR_ELEKTRO/pve12](https://bitbucket.org/HR_ELEKTRO/pve12).
@@ -84,13 +86,14 @@ Vul een commit bericht in. In dit geval `Versie nummer aangepast (als demo)`. Ze
 ![klik op Stage All in SourceTree](screen7a.png)
 
 Als om een wachtwoord wordt gevraagd moet je **niet** je BitBucket wachtwoord gebruiken maar een zogenoemd App password aanmaken. Zie: [https://bitbucket.org/account/settings/app-passwords/](https://bitbucket.org/account/settings/app-passwords/).
+-->
 
 ## Installatie op een desktop (met admin rechten)
 
 Download en installeer de volgende programma's:
 
 - [http://mirror.ctan.org/systems/texlive/tlnet/install-tl-windows.exe](http://mirror.ctan.org/systems/texlive/tlnet/install-tl-windows.exe)
-- [https://www.sourcetreeapp.com/](https://www.sourcetreeapp.com/)
+- [https://github.com/apps/desktop](https://github.com/apps/desktop)
 - [https://texstudio.org/](https://texstudio.org/)
 - [http://gnuwin32.sourceforge.net/downlinks/coreutils.php](http://gnuwin32.sourceforge.net/downlinks/coreutils.php)
 - [http://gnuwin32.sourceforge.net/downlinks/make.php](http://gnuwin32.sourceforge.net/downlinks/make.php)
@@ -100,6 +103,7 @@ Installeer alle programma's in hun default directories.
 ## Microsoft Visual Studio Code
 
 Daniël zegt: ik gebruik tegenwoordig Visual Studio Code voor LaTeX documenten. Dit heeft diverse voordelen zoals geïntegreerde git manager, preview in je browser met synchronisatie, en een betere (IntelliSense) autocomplete dan TeXstudio heeft.
+Inmiddels zijn de meeste collega's overgestapt op Visual Studio Code.
 
 ### Installatie Microsoft Visual Studio Code met LaTeX extensies
 
@@ -126,7 +130,7 @@ Onder settings->extensions->LaTeX zijn een aantal dingen die handig zijn:
 - Intellisense -> Packages: Extra, meeste dingen worden al door intellisense aangevuld, maar niet extra packages. Wil je dit wel moet je het even toevoegen. Tot nu toe miste ik alleen siunitx.
 - Latex Workshop: Show Context Menu, dan kun je ook met rechtermuisknop wat commando’s vinden.
 
-Daniël zegt: Ik gebruik BitBucket met [ssh-keys](https://bitbucket.org/account/settings/ssh-keys/) wat mooi werkt. Harry merkt op: Als alternatief kun je ook een [App password](https://bitbucket.org/account/settings/app-passwords/) aanmaken.
+Daniël zegt: Ik gebruik BitBucket met [ssh-keys](https://bitbucket.org/account/settings/ssh-keys/) wat mooi werkt. 
 
 Tot slot zegt Daniël, voor de echte Nerds: Ik gebruik ook de Remote WSL extensie, zie [Developing in the Windows Subsystem for Linux with Visual Studio Code](https://code.visualstudio.com/docs/remote/wsl). Zodat ik in een Linux omgeving kan werken op een Windows machine.
 
@@ -139,4 +143,4 @@ Een lijst met keyboard Shortcuts vind je hier: [https://github.com/James-Yu/LaTe
 # Handleidig HR-ELE LaTeX-stijl
 
 **Vergeet niet om de handleiding voor de LaTeX-stijl te lezen:**
-[https://bitbucket.org/HR_ELEKTRO/latex-stijl/downloads/Handleiding_LaTeX-stijl_HR_ebook.pdf](https://bitbucket.org/HR_ELEKTRO/latex-stijl/downloads/Handleiding_LaTeX-stijl_HR_ebook.pdf).
+[Handleiding_LaTeX-stijl_HR_ebook.pdf](https://bitbucket.org/HR_ELEKTRO/latex-stijl/downloads/Handleiding_LaTeX-stijl_HR_ebook.pdf).
