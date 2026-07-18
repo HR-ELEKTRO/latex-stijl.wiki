@@ -52,7 +52,7 @@ Enkele specifieke voorbeelden:
 
 ## Installeren van de benodigde software
 
-Een installatiehandleiding vind je [hier](Install.md).
+Een installatiehandleiding vind je [hier](Install).
 
 ## Belangrijke tips
 
