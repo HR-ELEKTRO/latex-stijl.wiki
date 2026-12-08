@@ -134,7 +134,7 @@ Daniël zegt: Ik gebruik BitBucket met [ssh-keys](https://bitbucket.org/account/
 
 Tot slot zegt Daniël, voor de echte Nerds: Ik gebruik ook de Remote WSL extensie, zie [Developing in the Windows Subsystem for Linux with Visual Studio Code](https://code.visualstudio.com/docs/remote/wsl). Zodat ik in een Linux omgeving kan werken op een Windows machine.
 
-Erwin heeft ook nog een goede tip: In Visual Studio Code is er een extra extensie te downloaden genaamd: "ltex". Dat combineert het programma Languagetool met LaTeX. Languagetool is een spellingschecker, maar het controleert tevens op grammatica. Daarnaast kan het ook stijlvormen in de tekst verbeteren. Hier maak ik dankbaar gebruik van.
+Erwin heeft ook nog een goede tip: In Visual Studio Code is er een extra extensie te downloaden genaamd: "LTeX+". Dat combineert het programma Languagetool met LaTeX. Languagetool is een spellingschecker, maar het controleert tevens op grammatica. Daarnaast kan het ook stijlvormen in de tekst verbeteren. Hier maak ik dankbaar gebruik van.
 
 Bij het gebruik van Visual Code moet het root document aangegeven worden met het commando: `% !TEX root = filename.tex`. Dit is nodig omdat het `\documentclass`-commando in het bestand style_nl_NL.tex of style_en_US.tex staat.
 
